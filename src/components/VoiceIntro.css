@@ -1,0 +1,100 @@
+.voice-intro {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 1000;
+  width: 280px;
+  padding: 22px;
+  text-align: center;
+  border: 1px solid rgba(103, 232, 249, 0.35);
+  border-radius: 20px;
+  background: rgba(12, 15, 40, 0.92);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 0 30px rgba(34, 211, 238, 0.15);
+  color: white;
+}
+
+.voice-orb {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 12px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: radial-gradient(circle, #22d3ee, #4338ca 65%, #171044);
+  box-shadow: 0 0 20px #22d3ee, 0 0 40px #8b5cf6;
+  animation: voicePulse 2s infinite ease-in-out;
+}
+
+.voice-orb span {
+  font-size: 27px;
+}
+
+.voice-intro h3 {
+  margin: 8px 0;
+  color: #67e8f9;
+}
+
+.voice-intro p {
+  color: #cbd5e1;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.voice-controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.voice-controls button {
+  border: 1px solid rgba(103, 232, 249, 0.5);
+  border-radius: 30px;
+  padding: 10px 14px;
+  background: linear-gradient(135deg, #4338ca, #0891b2);
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.voice-controls button:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 15px #22d3ee;
+}
+
+.voice-status {
+  display: block;
+  min-height: 15px;
+  margin-top: 12px;
+  color: #67e8f9;
+  font-size: 11px;
+}
+
+@keyframes voicePulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 20px #22d3ee, 0 0 40px #8b5cf6;
+  }
+  50% {
+    transform: scale(1.08);
+    box-shadow: 0 0 30px #22d3ee, 0 0 55px #8b5cf6;
+  }
+}
+
+@media (max-width: 600px) {
+  .voice-intro {
+    width: auto;
+    max-width: 250px;
+    right: 12px;
+    bottom: 12px;
+    padding: 15px;
+  }
+
+  .voice-orb {
+    width: 50px;
+    height: 50px;
+  }
+}

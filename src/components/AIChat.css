@@ -1,0 +1,126 @@
+.ai-chat {
+  width: 100%;
+  max-width: 420px;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  background: rgba(10, 20, 35, 0.95);
+  border: 1px solid rgba(0, 220, 255, 0.4);
+  border-radius: 18px;
+  overflow: hidden;
+  color: white;
+  box-shadow: 0 0 25px rgba(0, 220, 255, 0.15);
+}
+
+.ai-chat-header {
+  padding: 18px;
+  background: rgba(0, 220, 255, 0.08);
+  border-bottom: 1px solid rgba(0, 220, 255, 0.25);
+}
+
+.ai-chat-header h3 {
+  margin: 0;
+  color: #00e5ff;
+}
+
+.ai-chat-header span {
+  display: block;
+  margin-top: 5px;
+  color: #aab8c8;
+  font-size: 12px;
+}
+
+.ai-chat-messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ai-message {
+  max-width: 85%;
+  padding: 11px 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.ai-message.assistant {
+  align-self: flex-start;
+  background: rgba(0, 220, 255, 0.12);
+  border: 1px solid rgba(0, 220, 255, 0.2);
+}
+
+.ai-message.user {
+  align-self: flex-end;
+  background: #075b75;
+}
+
+.ai-chat-input {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid rgba(0, 220, 255, 0.2);
+}
+
+.ai-chat-input input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border-radius: 9px;
+  border: 1px solid #31536a;
+  background: #101e30;
+  color: white;
+  outline: none;
+}
+
+.ai-chat-input button {
+  padding: 0 17px;
+  border: none;
+  border-radius: 9px;
+  background: #00c8e5;
+  color: #00131b;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.ai-chat-input button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.brand-group {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ai-assistant {
+  position: relative;
+  display: flex;
+  align-items: center;
+  z-index: 10000;
+}
+
+.ai-toggle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  font-size: 27px;
+  border: 1px solid #00e5ff;
+  background: rgba(0, 220, 255, 0.15);
+  color: #00e5ff;
+  cursor: pointer;
+}
+
+.ai-chat {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 380px;
+  max-width: 90vw;
+  height: 520px;
+  z-index: 10001;
+}

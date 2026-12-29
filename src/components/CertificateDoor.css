@@ -1,0 +1,311 @@
+.certificate-door-section {
+  text-align: center;
+  padding: 80px 20px;
+  color: #fff;
+  overflow: hidden;
+}
+
+.certificate-door-section h2 {
+  font-size: 32px;
+  color: #d8b4fe;
+  margin-bottom: 10px;
+}
+
+.certificate-door-section > p {
+  color: #b9a7d6;
+  margin-bottom: 55px;
+}
+
+/* THREE DOORS IN ONE ROW */
+.certificate-doors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.certificate-door-card {
+  min-width: 0;
+  text-align: center;
+}
+
+/* DOOR SIZE AND 3D */
+.door-scene {
+  width: 100%;
+  max-width: 280px;
+  height: 390px;
+  margin: auto;
+  perspective: 1200px;
+}
+
+.door-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 12px;
+  border: 5px solid #8b5cf6;
+  border-radius: 12px;
+  background: linear-gradient(
+    145deg,
+    #c084fc,
+    #581c87,
+    #2e1065
+  );
+  box-shadow:
+    0 0 15px #a855f7,
+    0 0 35px #9333ea,
+    inset 0 0 15px #d8b4fe;
+}
+
+.door-inside {
+  position: absolute;
+  inset: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+    135deg,
+    #f3e8ff,
+    #c084fc,
+    #7e22ce
+  );
+  overflow: hidden;
+}
+
+.certificate-content {
+  width: 90%;
+  padding: 15px;
+  color: #32104d;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #fff;
+  opacity: 0;
+  transform: scale(0.7);
+  transition: all 0.7s ease 0.35s;
+}
+
+.certificate-content span {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.certificate-content h3 {
+  font-size: 19px;
+  margin: 12px 0;
+}
+
+.certificate-content p {
+  font-size: 13px;
+}
+
+.certificate-content a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 9px 12px;
+  border-radius: 20px;
+  background: #7e22ce;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.door {
+  position: absolute;
+  inset: 12px;
+  transform-origin: left center;
+  transition: transform 1.2s cubic-bezier(0.7, 0, 0.3, 1);
+  cursor: pointer;
+  z-index: 2;
+  outline: none;
+}
+
+.door-panel {
+  position: absolute;
+  inset: 0;
+  border: 4px solid #c084fc;
+  border-radius: 5px;
+  background: linear-gradient(
+    120deg,
+    #6b21a8,
+    #a855f7,
+    #581c87
+  );
+  box-shadow:
+    inset 0 0 25px #2e1065,
+    0 0 20px #a855f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.door-panel::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 2px solid #e9d5ff;
+  border-radius: 5px;
+}
+
+.door-panel::after {
+  content: "";
+  position: absolute;
+  inset: 55px 25px;
+  border: 2px solid #d8b4fe;
+  border-radius: 5px;
+}
+
+.door-decoration {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: #f3e8ff;
+  text-shadow: 0 0 12px #fff;
+}
+
+.door-decoration span {
+  display: block;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.door-decoration small {
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.door-handle {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #f5d0fe;
+  box-shadow: 0 0 12px #fff;
+}
+
+.door-open .door {
+  transform: rotateY(-110deg);
+}
+
+.door-open .certificate-content {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* DOOR TITLES */
+.door-title {
+  color: #e9d5ff;
+  font-size: 19px;
+  margin: 22px 0 8px;
+}
+
+.door-organization {
+  color: #b9a7d6;
+  font-size: 14px;
+}
+
+/* BUTTON */
+.door-action {
+  margin-top: 20px;
+  padding: 12px 28px;
+  border: 1px solid #c084fc;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #7e22ce, #4c1d95);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 18px #9333ea88;
+  transition: 0.3s ease;
+}
+
+.door-action:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 28px #c084fc;
+}
+
+/* BLUE DATA ANALYTICS DOOR */
+.certificate-door-card.blue .door-frame {
+  border-color: #38bdf8;
+  background: linear-gradient(145deg, #7dd3fc, #075985, #082f49);
+  box-shadow: 0 0 15px #38bdf8, 0 0 35px #0284c7;
+}
+
+.certificate-door-card.blue .door-panel {
+  border-color: #7dd3fc;
+  background: linear-gradient(120deg, #075985, #0284c7, #082f49);
+  box-shadow: inset 0 0 25px #082f49, 0 0 20px #38bdf8;
+}
+
+.certificate-door-card.blue .door-panel::before {
+  border-color: #bae6fd;
+}
+
+.certificate-door-card.blue .door-panel::after {
+  border-color: #7dd3fc;
+}
+
+.certificate-door-card.blue .door-action {
+  border-color: #38bdf8;
+  background: linear-gradient(135deg, #0284c7, #075985);
+  box-shadow: 0 0 18px #0284c788;
+}
+
+/* PINK PYTHON DOOR */
+.certificate-door-card.pink .door-frame {
+  border-color: #f472b6;
+  background: linear-gradient(145deg, #f9a8d4, #9d174d, #500724);
+  box-shadow: 0 0 15px #f472b6, 0 0 35px #db2777;
+}
+
+.certificate-door-card.pink .door-panel {
+  border-color: #f9a8d4;
+  background: linear-gradient(120deg, #9d174d, #db2777, #500724);
+  box-shadow: inset 0 0 25px #500724, 0 0 20px #f472b6;
+}
+
+.certificate-door-card.pink .door-panel::before {
+  border-color: #fbcfe8;
+}
+
+.certificate-door-card.pink .door-panel::after {
+  border-color: #f9a8d4;
+}
+
+.certificate-door-card.pink .door-action {
+  border-color: #f472b6;
+  background: linear-gradient(135deg, #db2777, #9d174d);
+  box-shadow: 0 0 18px #db277788;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .certificate-doors-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px 20px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .certificate-door-section {
+    padding: 60px 15px;
+  }
+
+  .certificate-doors-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .door-scene {
+    width: 240px;
+    height: 340px;
+  }
+
+  .certificate-door-section h2 {
+    font-size: 26px;
+  }
+}
